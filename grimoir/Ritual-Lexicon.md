@@ -7,7 +7,10 @@ The vocabulary of Séance, drawn from the [project concept](https://github.com/F
 | Term | Meaning |
 |---|---|
 | Séance | The satirical enterprise architecture workshop game and the name for a session played with the board. |
-| Sitting | One play session covering a Spirit-driven Architecture Development Method cycle from Phase A to Phase H. |
+| Sitting | One play session triggered by one new business requirement, covering one S-ADM cycle from Phase A to H and its Spiritual Audit. |
+| The Cycle of Summoning | The requirement-driven game lifecycle across successive sittings. [The Cycle of Summoning](The-Cycle-of-Summoning) |
+| The Covenant of the Circle | The role action matrix governing reactions to spirit responses. [The Covenant of the Circle](The-Covenant-of-the-Circle) |
+| The Wrath of the Spirits | Game Over when active business requirements are confirmed mutually irreconcilable. |
 | Enterprise Architecture (EA) | The discipline of describing how an organisation's business, applications, data and technology fit together. |
 | Spirit-driven Architecture Development Method (S-ADM) | The game's method for turning business requirements into fictional architecture decisions through collective divination. |
 | Enterprise Architecture Ouija Board | The playing surface with architecture domains, technologies and answer fields. The infographic labels it *Ritualbrett*. |
@@ -22,13 +25,13 @@ The vocabulary of Séance, drawn from the [project concept](https://github.com/F
 | Preparing the Circle | The setup step before opening the Architecture Portal, when the circle agrees on the session's scope, answer method, roles, time and record keeping. [The Order of the Rite](Order-of-the-Rite#preparing-the-circle) |
 | Recorder | An optional assignment for a participant who maintains the Requirements Ledger and writes the Architecture Divination Records during the session. |
 | Opening the Architecture Portal | Begin by placing fingertips on the planchette and asking whether an architect is among the participants. |
-| Invocation of Requirements | Read the business requirements aloud, including any contradictions. |
+| Invocation of Requirements | Introduce one new business requirement and retain the previously active requirements. |
 | Requirements Ledger | The record of current requirements, changes and affected architecture decisions throughout phases A–H. [The Order of the Rite](Order-of-the-Rite#the-requirements-ledger) |
 | Spirit-driven Decision Making | Ask one question at a time and let the planchette or the Digital Oracle select an answer. |
 | Assembling the Manifestations | Phase E of a sitting, when the circle combines its available role options into candidate solutions and an optional Recorder captures them. [The Order of the Rite](Order-of-the-Rite#assembling-the-manifestations) |
 | Architecture Decision Ritual | Record decisions in an Architecture Divination Record. Follow up on ambiguous answers and record decisions that remain unresolved. |
-| Closing the Portal | Move the planchette to END OF SUPPORT to end the session. |
-| Architecture Backlog | The list where unresolved decisions remain as ghosts after the séance. |
+| Closing the Portal | Move the planchette to END OF SUPPORT after a successful audit or confirmed Game Over; an early selection triggers review. |
+| Architecture Backlog | The list of unresolved architectural questions; blocking items must be addressed in the same sitting before a successful closing. |
 | Digital Oracle | The proposed digital version that would randomly select answers from fictional pools and keep a session history. |
 | NECRO | Non-deterministic Enterprise Conjuration and Ritual Orchestration, the working name for the orchestration engine. |
 | Manifest Grimoir | The workflow that publishes the Grimoir's pages and illustrations to the project wiki. |
@@ -118,7 +121,7 @@ Each role has a play prompt in [The Séance Circle](Seance-Circle).
 | Summoned Architecture | Target State Architecture | The intended architecture assembled from the session's decisions. |
 | Transitional Possession | Transition Architecture | An intermediate architecture on the way from the haunted to the summoned state. |
 | Architecture Grimoir, Architecture Grimoire | Architecture Repository | The collection of rituals, terminology and architecture records. The illustrations also use *EA Grimoire*. |
-| Karmic Debt | Technical Debt | The future cost of architecture compromises, also named as a potential KPI. |
+| Karmic Debt | Technical Debt | The future cost of architecture compromises, also named as a potential KPI. Its game mechanics are out of scope for the current rules draft. |
 | Spiritual Audit | Architecture Review | The closing recap that checks the Summoned Architecture against current requirements and the Sacred Commandments and identifies work for follow-up. [The Order of the Rite](Order-of-the-Rite#the-spiritual-audit) |
 | Technical Exorcism | Decommissioning | The ritual removal of retired systems or components. |
 | Infrastructure as Curse | Infrastructure as Code | The satirical name for describing cursed infrastructure in code. Fictional HCL models represent the Haunted Architecture at the start and the Summoned Architecture at the end of a sitting. [Infrastructure as Curse](Infrastructure-as-Curse) |

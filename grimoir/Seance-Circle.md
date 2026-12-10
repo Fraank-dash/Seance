@@ -1,6 +1,6 @@
 # The Séance Circle
 
-Use these profiles to assign roles before opening the Architecture Portal.
+Use these profiles to assign roles before opening the Architecture Portal. [The Covenant of the Circle](The-Covenant-of-the-Circle) defines their permitted reactions to each spirit response.
 
 ## Enterprise Medium
 
@@ -36,7 +36,7 @@ Use these profiles to assign roles before opening the Architecture Portal.
 
 ## Karmic Auditor
 
-**Charge** Check summoned decisions against the Sacred Commandments and call out Karmic Debt.
+**Charge** Check summoned decisions against the Sacred Commandments and active requirements; challenge contradictions and missing evidence. Karmic Debt mechanics are deferred.
 
 **At the table** During the Architecture Decision Ritual, point out a consequence or an exception that belongs in the Architecture Divination Record. Review the full Summoned Architecture against the Sacred Commandments during [the Spiritual Audit](Order-of-the-Rite#the-spiritual-audit).
 

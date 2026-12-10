@@ -9,7 +9,9 @@ This wiki documents the rituals, rules, terminology and cursed architecture patt
 ## The sacred texts
 
 - [The Séance Circle](Seance-Circle)
+- [The Cycle of Summoning](The-Cycle-of-Summoning)
 - [The Order of the Rite](Order-of-the-Rite)
+- [The Covenant of the Circle](The-Covenant-of-the-Circle)
 - [The Ritual Kit](Ritual-Kit)
 - [Infrastructure as Curse](Infrastructure-as-Curse)
 - [Ritual Lexicon](Ritual-Lexicon)

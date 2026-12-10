@@ -24,6 +24,8 @@ Import the planchette model in millimetres and place its flat underside on the b
 
 Choose a fictional starting architecture from [Infrastructure as Curse](grimoir/Infrastructure-as-Curse.md). Preserve its Haunted Architecture and finish the sitting with a Summoned Architecture, a diff and traceable ADRs.
 
+Play one new business requirement per sitting. [The Cycle of Summoning](grimoir/The-Cycle-of-Summoning.md) defines the game lifecycle and Game Over; [The Covenant of the Circle](grimoir/The-Covenant-of-the-Circle.md) defines role reactions.
+
 Start with [Preparing the Circle](grimoir/Order-of-the-Rite.md#preparing-the-circle), then follow the [sacred rules](#the-sacred-rules).
 
 The Architecture Grimoir collects the play materials in [The Ritual Kit](grimoir/Ritual-Kit.md) and the project's terminology in the [Ritual Lexicon](grimoir/Ritual-Lexicon.md). The [changelog](CHANGELOG.md) records the project's milestones and updates.
@@ -46,11 +48,11 @@ Find a profile and a sample line for each role in [The Séance Circle](grimoir/S
 ## The sacred rules
 
 1. **Opening the Architecture Portal.** Participants lightly place their fingertips on the planchette. Ask: “Is there an architect among us?”
-2. **Invocation of Requirements.** Read the business requirements aloud and enter them in the [Requirements Ledger](grimoir/Order-of-the-Rite.md#the-requirements-ledger). Contradictory requirements are particularly welcome.
-3. **Spirit-driven Decision Making.** The Enterprise Medium checks that proposed architecture options come from the roles in play. Ask one question at a time. Let the planchette select technologies, patterns or answers. Nobody should deliberately steer it, including the vendor. A digital version may use random selection instead.
+2. **Invocation of Requirements.** Introduce exactly one new business requirement alongside all still-active requirements in the [Requirements Ledger](grimoir/Order-of-the-Rite.md#the-requirements-ledger). Contradictory requirements are particularly welcome.
+3. **Spirit-driven Decision Making.** The Enterprise Medium checks that proposed architecture options come from the roles in play. Ask one question at a time. Let the planchette select technologies, patterns or answers. Apply the role-based reactions from the Covenant before confirming a decision. Nobody should deliberately steer it, including the vendor. A digital version may use random selection instead.
 4. **Architecture Decision Ritual.** Check the manifestation against the current requirements and record each decision in an Architecture Divination Record (ADR), including any intentional contradictions and their consequences. Default rationale: “The spirits demanded it.” If the board yields IT DEPENDS or NEEDS ALIGNMENT, ask a follow-up question and record unresolved decisions explicitly.
-5. **Spiritual Audit.** Review the Summoned Architecture against the Requirements Ledger and the Sacred Commandments. Record unresolved questions in the Architecture Backlog. [The Spiritual Audit](grimoir/Order-of-the-Rite.md#the-spiritual-audit)
-6. **Closing the Portal.** Retain the original and summoned HCL models, their diff, the Requirements Ledger, ADRs and Architecture Backlog. After the review, move the planchette to END OF SUPPORT. If the remaining work calls for another S-ADM cycle, use the Architecture Backlog to prepare a new sitting.
+5. **Spiritual Audit.** Review the Summoned Architecture against the Requirements Ledger and the Sacred Commandments. Record unresolved questions in the Architecture Backlog. Revisit the same sitting if requirements remain unmet or unverified. Confirm Game Over only for irreconcilable active requirements. [The Spiritual Audit](grimoir/Order-of-the-Rite.md#the-spiritual-audit)
+6. **Closing the Portal.** Retain the original and summoned HCL models, their diff, the Requirements Ledger, ADRs and Architecture Backlog. After the review, move the planchette to END OF SUPPORT. After a successful audit, the summoned model becomes the next Haunted Architecture and the next business requirement triggers a new sitting. If requirements are irreconcilable, the spirits are enraged and the game ends.
 
 The physical board relies on the ideomotor effect and group participation, not evidence of supernatural communication. A facilitator can stop the game at any time.
 
@@ -144,7 +146,7 @@ consequences:
 - **KPI:** Karmic Performance Indicator
 - **SDQ:** Spiritual Data Quality
 
-Potential KPIs: Karma Score, Karmic Debt, Reincarnation Rate, Chakra Coverage, Mean Time to Enlightenment and Dharma Compliance. These are satirical metrics, not scientific measurements.
+Potential KPIs: Karma Score, Karmic Debt, Reincarnation Rate, Chakra Coverage, Mean Time to Enlightenment and Dharma Compliance. These are satirical metrics, not scientific measurements. Karmic Debt and KPI mechanics are out of scope for the current rules draft.
 
 ## Occult Architecture Maturity Model (OAMM)
 

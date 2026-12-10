@@ -1,6 +1,6 @@
 # The Order of the Rite
 
-One sitting plays through one Spirit-driven Architecture Development Method (S-ADM) cycle, from Phase A to Phase H. The circle can revisit earlier phases during the same sitting when requirements or decisions change.
+One new business requirement triggers one sitting, which plays through one Spirit-driven Architecture Development Method (S-ADM) cycle, from Phase A to Phase H. The circle can revisit earlier phases during the same sitting when facts or decisions change. See [The Cycle of Summoning](The-Cycle-of-Summoning) for the game lifecycle and [The Covenant of the Circle](The-Covenant-of-the-Circle) for reactions to the spirits.
 
 ## Preparing the Circle
 
@@ -20,14 +20,14 @@ Once the settings are agreed, the Enterprise Medium opens the Architecture Porta
 
 ## The Requirements Ledger
 
-Enter the starting requirements during the Invocation of Requirements and keep the ledger open throughout phases A–H. Any participant can raise a change. The Recorder keeps track of what must be true, why it changed and which ADRs it affects. The circle works out what to do with the change.
+Enter the one new business requirement during the Invocation of Requirements and retain all previously active requirements. Keep the ledger open throughout phases A–H. Players may reveal constraints and clarify existing requirements; introducing another new business requirement waits until a successful closing. The Recorder tracks what must be true, why it changed and affected ADRs. Amendments or withdrawals must be explicitly permitted by the scenario and recorded.
 
 | Direction | At the table |
 |---|---|
-| Phases → requirements | A discovery, proposal or decision can add a requirement, clarify one or change its priority. Enter the change in the ledger. |
+| Phases → requirements | A discovery can reveal a scenario constraint or clarify an existing requirement. Record it and any permitted amendment in the ledger. |
 | Requirements → phases | Bring the current requirements to each invocation. When a change affects a proposed answer or an earlier ADR, the Enterprise Medium asks a follow-up question. Record any decision the circle leaves open in the Architecture Backlog. |
 
-In Phase F, the Technical Exorcist proposes running the old and new payroll systems in parallel. The Legacy Spirit points out that both systems would send the 06:00 export to Finance. The Recorder captures the requirement that Finance receive one export per run and links it to the interface decision from Phase C. The circle can revisit that decision by asking which system should send the export during the parallel run. The answer feeds back into the migration plan.
+In Phase F, the Technical Exorcist proposes running the old and new payroll systems in parallel. The Legacy Spirit points out that both systems would send the 06:00 export to Finance. The Recorder captures the revealed constraint that Finance receive one export per run and links it to the interface decision from Phase C. The circle can revisit that decision by asking which system should send the export during the parallel run. The answer feeds back into the migration plan.
 
 ## Assembling the Manifestations
 
@@ -35,7 +35,7 @@ In Phase E (Opportunities and Solutions), the circle combines options from the r
 
 The Enterprise Medium checks that each invocation asks one clear question and that the proposed architecture options come from the agreed role sets. When a result is ambiguous, the Medium asks a follow-up question. When a manifestation creates a contradiction, the Medium asks the circle to name the conflict and its consequence so both can be recorded in the ADR. Any decision still open goes into the Architecture Backlog.
 
-A cursed architecture can contain deliberate contradictions. For example, the board might make both the ERP and an Excel workbook authoritative for the same customer data. The circle can keep both in its Summoned Architecture and record the conflict with the single-source requirement and the resulting risk of duplicate or inconsistent records.
+A cursed architecture can contain deliberate contradictions. For example, the board might make both the ERP and an Excel workbook authoritative for the same customer data. The circle can keep both provisionally in the working model and record the conflict and resulting risk, but must revisit it if it prevents fulfillment of an active requirement.
 
 ## The Spiritual Audit
 
@@ -44,14 +44,14 @@ At the end of each sitting, the circle reviews the Summoned Architecture before 
 | Contribution | Review |
 |---|---|
 | Requirements Management | Walk through the current requirements and their Architecture Divination Records. Identify what the model covers, what still needs to be verified and which requirements remain open. |
-| Karmic Auditor | Check the model against the Sacred Commandments. Call out exceptions, compromises and Karmic Debt. The circle can do this together when the role is unassigned. |
+| Karmic Auditor | Check the model against the Sacred Commandments. Call out exceptions, missing evidence and contradictions. Karmic Debt mechanics are out of scope. The circle can do this together when the role is unassigned. |
 | Circle | Agree which decisions to carry forward and add unresolved questions to the Architecture Backlog. |
 
-In the payroll example, the ledger keeper checks whether the model gives exactly one system responsibility for the 06:00 export. The Karmic Auditor can flag a manual handover as Karmic Debt. If the circle still needs to work out who owns the handover, it records that question in the backlog.
+In the payroll example, the ledger keeper checks whether the model gives exactly one system responsibility for the 06:00 export. The Karmic Auditor can challenge a manual handover if it threatens the single-export constraint. If the circle still needs to work out who owns the handover, it records that question in the backlog.
 
-Compare the Haunted and Summoned HCL models before closing. Retain the diff, link changed fields to the ADRs and keep unresolved requirements and Karmic Debt in the session records. [Infrastructure as Curse](Infrastructure-as-Curse)
+Compare the Haunted and Summoned HCL models before closing. Retain the diff, link changed fields to the ADRs and keep unresolved requirements and contradictions in the session records. [Infrastructure as Curse](Infrastructure-as-Curse)
 
-The Enterprise Medium then closes the portal at END OF SUPPORT. If the remaining work calls for another cycle, prepare a new sitting using the latest Summoned Architecture, the Requirements Ledger and the Architecture Backlog to set its scope.
+If all active requirements are satisfied in the fictional model, the Medium closes the portal at END OF SUPPORT and the next new requirement triggers a new sitting using the accepted architecture and ledger. If work remains, revisit or resume the same sitting. If active requirements are confirmed irreconcilable, close the portal and end the game: The Wrath of the Spirits. See [The Cycle of Summoning](The-Cycle-of-Summoning#the-spiritual-audit).
 
 ## A Spiritualist séance
 
@@ -158,7 +158,7 @@ config:
 ---
 flowchart LR
     accTitle: The S-ADM play sequence
-    accDescr: The circle prepares, opens the portal and plays phases A to H in one sitting. Requirements shape invocations and decisions can change requirements. After the Spiritual Audit the circle closes the portal. Open work can lead to another sitting.
+    accDescr: The circle prepares, opens the portal and plays phases A to H in one sitting. Requirements shape invocations and discoveries clarify constraints. The audit gates closing; open work returns to the same sitting. A successful sitting enables the next requirement.
 
     subgraph sitting ["Sitting lifecycle"]
         direction TB
@@ -171,10 +171,15 @@ flowchart LR
         e["<b>E · Assembling the Manifestations</b><br/>Combine the available role options"]
         f["<b>F · Migration Planning</b><br/>Sequence the transition"]
         g["<b>G · Implementation Governance</b><br/>Review the proposed implementation"]
-        h["<b>H · Spiritual Audit</b><br/>Review requirements, principles and Karmic Debt<br/>Ledger keeper and Karmic Auditor"]
+        h["<b>H · Architecture Change Management</b><br/>Submit candidate to Spiritual Audit"]
+        audit{"Spiritual Audit"}
+        wrath["The Wrath of the Spirits · Game Over"]
         close_portal["<b>Closing the Portal</b><br/>END OF SUPPORT"]
-        prep --> open_portal --> a --> b --> c --> d --> e --> f --> g --> h --> close_portal
-        close_portal -.->|"Another sitting if needed<br/>Carry the model, ledger and backlog"| prep
+        prep --> open_portal --> a --> b --> c --> d --> e --> f --> g --> h --> audit
+        audit -->|"All active requirements satisfied"| close_portal
+        audit -.->|"More work · same sitting"| a
+        audit -->|"Irreconcilable requirements · close portal"| wrath
+        close_portal -.->|"Next requirement · next sitting"| prep
     end
 
     subgraph exchange ["Requirements and ADRs"]

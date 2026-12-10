@@ -21,10 +21,14 @@ The model measures 81 × 62 × 5 mm and has a 10 mm viewing opening. Import the 
 
 Choose a starting curse from [Infrastructure as Curse](Infrastructure-as-Curse), preserve the original HCL model, and prepare a separate copy for the sitting's manifestations. No Terraform deployment is required.
 
+## Game rules
+
+Use [The Cycle of Summoning](The-Cycle-of-Summoning) for one requirement per sitting and [The Covenant of the Circle](The-Covenant-of-the-Circle) for role reactions.
+
 ## Session Records
 
 Set out paper or open a shared document for the sitting's records.
 
 - Track requirements and the decisions they affect. [Requirements Ledger](Order-of-the-Rite#the-requirements-ledger)
 - Record each decision's invocation, manifestation and consequences. [Architecture Divination Record example](https://github.com/Fraank-dash/Seance/blob/main/README.md#architecture-divination-record)
-- Track unresolved questions for a follow-up sitting. [Architecture Backlog at the Spiritual Audit](Order-of-the-Rite#the-spiritual-audit)
+- Track unresolved questions; blocking questions keep the current sitting open. [Architecture Backlog at the Spiritual Audit](Order-of-the-Rite#the-spiritual-audit)

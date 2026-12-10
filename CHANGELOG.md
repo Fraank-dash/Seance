@@ -13,8 +13,11 @@ The project intends to follow [Semantic Versioning](https://semver.org/).
 
 - Three playable Infrastructure as Curse scenarios: The Eternal Spreadsheet, The Kubernetes Shrine and The Undead Mainframe, with fictional HCL baselines, example targets, requirements, invocation cards, ADRs and audit notes.
 
+- Add The Cycle of Summoning (requirement-driven game lifecycle and statecharts) and The Covenant of the Circle (draft role action matrix).
+
 ### Docs
 
+- Define one new requirement per sitting, carry forward all active requirements, and end the game only on confirmed irreconcilable requirements. Defer Karmic Debt mechanics and align existing Grimoir rules.
 - Make the Haunted-to-Summoned Architecture transformation the central game artifact and link the curses from the README and Grimoir. Mark fictional Terraform examples complete in the roadmap.
 
 ## v0.3.0 - 11-12-2026

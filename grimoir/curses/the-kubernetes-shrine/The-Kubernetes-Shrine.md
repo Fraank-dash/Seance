@@ -27,6 +27,8 @@ locals {
 
 ## Requirements Ledger
 
+Use these requirements as scenario material: agree which are initially active and introduce the others one at a time, one per sitting, following [The Cycle of Summoning](The-Cycle-of-Summoning).
+
 - REQ-01: Keep the service available during a single node failure.
 - REQ-02: Scale for seasonal traffic peaks.
 - REQ-03: Provide an accountable incident response owner.
@@ -42,6 +44,8 @@ Offer these options only if the corresponding role is in play, or the circle ass
 | Who shall be awakened at 3 AM? | The intern; operations team; the spirits | Spiritual Stakeholder |
 
 ## Example manifestation (not a prescribed outcome)
+
+This is an illustrative intermediate or unresolved model, not a successful closing. Revisit the same sitting while any active requirement remains unmet or unverified.
 
 Do not reveal this example before playing if the circle wants an unspoiled sitting. The actual board results determine the target. Copy the baseline into a separate session directory as `summoned.tf` and change only decisions confirmed by the circle.
 
@@ -107,4 +111,4 @@ REQ-01: unresolved; high availability is still false. REQ-02: unverified; no cap
 
 **Architecture Backlog:** Separate failure domains, establish capacity evidence, and define an incident rota.
 
-The circle may retain deliberate contradictions. Record the debt and unresolved requirements rather than quietly correcting the spirits. Close the portal at END OF SUPPORT.
+The circle may record deliberate contradictions and unresolved requirements rather than quietly correcting the spirits. Revisit the same sitting for blocking issues; close the portal only after a successful audit or confirmed irreconcilable requirement conflict.

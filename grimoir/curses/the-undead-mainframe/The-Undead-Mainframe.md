@@ -29,6 +29,8 @@ locals {
 
 ## Requirements Ledger
 
+Use these requirements as scenario material: agree which are initially active and introduce the others one at a time, one per sitting, following [The Cycle of Summoning](The-Cycle-of-Summoning).
+
 - REQ-01: Replace the legacy payroll mainframe without interrupting payroll.
 - REQ-02: Finance receives exactly one 06:00 export per payroll run.
 - REQ-03: Preserve an auditable migration and rollback plan.
@@ -44,6 +46,8 @@ Offer these options only if the corresponding role is in play, or the circle ass
 | Which system shall send the 06:00 export? | Mainframe; replacement; both systems | Legacy Spirit |
 
 ## Example manifestation (not a prescribed outcome)
+
+This is an illustrative intermediate or unresolved model, not a successful closing. Revisit the same sitting while any active requirement remains unmet or unverified.
 
 Do not reveal this example before playing if the circle wants an unspoiled sitting. The actual board results determine the target. Copy the baseline into a separate session directory as `summoned.tf` and change only decisions confirmed by the circle.
 
@@ -109,4 +113,4 @@ REQ-01: unverified; the old mainframe remains active. REQ-02: violated by duplic
 
 **Architecture Backlog:** Select exactly one export owner, reconcile payroll results, and agree cutover and rollback criteria.
 
-The circle may retain deliberate contradictions. Record the debt and unresolved requirements rather than quietly correcting the spirits. Close the portal at END OF SUPPORT.
+The circle may record deliberate contradictions and unresolved requirements rather than quietly correcting the spirits. Revisit the same sitting for blocking issues; close the portal only after a successful audit or confirmed irreconcilable requirement conflict.
