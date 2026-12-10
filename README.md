@@ -4,9 +4,27 @@
 
 **Spirit-driven Architecture Development Method (S-ADM)** — a satirical alternative to conventional enterprise architecture workshops, intended to summon Cursed Infrastructure through collective divination.
 
-Status: initial concept, v0.1. This is a parody and a workshop game, not a production architecture or governance method.
+Status: concept draft, v0.2.0.
+
+## Use cases
+
+- Run a satirical workshop game with enterprise architects, facilitators and stakeholders.
+- Use deliberately absurd architecture decisions to start a discussion about requirements, trade-offs and governance.
+
+## Non-use cases
+
+- Production architecture design, technical selection or deployment.
+- Architecture approvals, compliance assessments or service-level commitments.
+
+## Getting started
+
+For a tabletop session, use the [board illustration](grimoir/visions/enterprise-architecture-ouija-board.png) and a movable pointer as the planchette. Start with [Preparing the Circle](grimoir/Order-of-the-Rite.md#preparing-the-circle), then follow the [sacred rules](#the-sacred-rules).
+
+The Architecture Grimoir collects the project's terminology in the [Ritual Lexicon](grimoir/Ritual-Lexicon.md). The [changelog](CHANGELOG.md) records the project's milestones and updates.
 
 ## Roles
+
+Find a profile and a sample line for each role in [The Séance Circle](grimoir/Seance-Circle.md).
 
 | Role | Responsibility |
 |---|---|
@@ -22,12 +40,15 @@ Status: initial concept, v0.1. This is a parody and a workshop game, not a produ
 ## The sacred rules
 
 1. **Opening the Architecture Portal.** Participants lightly place their fingertips on the planchette. Ask: “Is there an architect among us?”
-2. **Invocation of Requirements.** Read the business requirements aloud. Contradictory requirements are particularly welcome.
-3. **Spirit-driven Decision Making.** Ask one question at a time. Let the planchette select technologies, patterns or answers. Nobody should deliberately steer it, including the vendor. A digital version may use random selection instead.
-4. **Architecture Decision Ritual.** Record each decision in an Architecture Divination Record (ADR). Default rationale: “The spirits demanded it.” If the board yields IT DEPENDS or NEEDS ALIGNMENT, ask a follow-up question; record unresolved decisions explicitly.
-5. **Closing the Portal.** Once the target architecture is assembled, move the planchette to END OF SUPPORT. Unresolved decisions remain as ghosts in the architecture backlog.
+2. **Invocation of Requirements.** Read the business requirements aloud and enter them in the [Requirements Ledger](grimoir/Order-of-the-Rite.md#the-requirements-ledger). Contradictory requirements are particularly welcome.
+3. **Spirit-driven Decision Making.** The Enterprise Medium checks that proposed architecture options come from the roles in play. Ask one question at a time. Let the planchette select technologies, patterns or answers. Nobody should deliberately steer it, including the vendor. A digital version may use random selection instead.
+4. **Architecture Decision Ritual.** Check the manifestation against the current requirements and record each decision in an Architecture Divination Record (ADR), including any intentional contradictions and their consequences. Default rationale: “The spirits demanded it.” If the board yields IT DEPENDS or NEEDS ALIGNMENT, ask a follow-up question and record unresolved decisions explicitly.
+5. **Spiritual Audit.** Review the Summoned Architecture against the Requirements Ledger and the Sacred Commandments. Record unresolved questions in the Architecture Backlog. [The Spiritual Audit](grimoir/Order-of-the-Rite.md#the-spiritual-audit)
+6. **Closing the Portal.** After the review, move the planchette to END OF SUPPORT. If the remaining work calls for another S-ADM cycle, use the Architecture Backlog to prepare a new sitting.
 
 The physical board relies on the ideomotor effect and group participation, not evidence of supernatural communication. A facilitator can stop the game at any time.
+
+The historical séance and the enterprise architecture development cycle behind the game are described in [The Order of the Rite](grimoir/Order-of-the-Rite.md).
 
 ## Board vocabulary
 

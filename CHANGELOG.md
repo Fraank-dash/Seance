@@ -5,19 +5,37 @@ All notable manifestations of this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 The project intends to follow [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+[Changes on main](https://github.com/Fraank-dash/Seance/commits/main/)
+
+## v0.2.0 - 10-12-2026
 
 ### Added
 
 - MIT license and changelog.
 - Initial Architecture Grimoir home page under `grimoir/`.
 - Manifest Grimoir GitHub Actions workflow for publishing Markdown pages to the repository wiki on changes to `main` or manual invocation.
-
 - Move the board artwork into `grimoir/visions/` and publish visual assets alongside the wiki pages.
 
-## [0.1.0] - 2026-12-10
+### Docs
 
-Initial concept draft — *The First Summoning*. This entry documents the concept milestone, not a tagged software release.
+- Add the Ritual Lexicon with terminology from the project concept and board illustrations, and link it from the Grimoir home page and README.
+- Add The Séance Circle with play prompts for all eight roles, and link it from the Grimoir home page, Ritual Lexicon and README.
+- Add The Order of the Rite with reference sequences for a Spiritualist séance and the TOGAF ADM, and link it from the Grimoir home page and README.
+- Illustrate both sequences in The Order of the Rite with Mermaid diagrams for the séance participants, ADM phases and continuous requirements management.
+- Show the invoked spirits as a silent presence in the séance sequence diagram.
+- Annotate the TOGAF ADM diagram with example enterprise architecture contributors and related Séance roles.
+- Document Preparing the Circle as the game's setup step, including an optional Recorder, and link it from the README and Ritual Lexicon.
+- Assign the Enterprise Medium to Preliminary in the ADM diagram and document the preparation duty in the role profile.
+- Document how the Recorder maintains the Requirements Ledger and how changed requirements feed back into phase work and earlier decisions.
+- Define one sitting as an S-ADM cycle, add the closing Spiritual Audit and mark a follow-up cycle as another sitting in the ADM diagram.
+- Document Phase E with limited role options and an optional Recorder, and record how the Enterprise Medium facilitates play and surfaces contradictions.
+- Add a Mermaid diagram of the S-ADM sitting, its requirements and decision loop, and the handoff to a follow-up sitting.
+- Document the workshop use cases, non-use cases and setup in the README, and link the changelog.
+- Bump the concept version in the README to v0.2.0 and use the repository's version and date format for changelog milestones.
+
+## v0.1.0 - 10-12-2026
+
+Initial concept draft, *The First Summoning*, recorded as an untagged [concept milestone][0.1.0].
 
 ### Added
 
@@ -35,5 +53,4 @@ Initial concept draft — *The First Summoning*. This entry documents the concep
 - The interactive oracle and architecture exports are not yet implemented.
 - No production infrastructure is provisioned. The spirits provide no uptime guarantees.
 
-[Unreleased]: https://github.com/Fraank-dash/Seance/commits/main/
 [0.1.0]: https://github.com/Fraank-dash/Seance/commit/2c8ddcbac7f23da6aa9e01423f3412bb74ff910c
