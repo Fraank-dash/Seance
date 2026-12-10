@@ -1,0 +1,85 @@
+name: Manifest Grimoir
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'grimoir/**'
+      - '.github/workflows/manifest-grimoir.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: manifest-grimoir
+  cancel-in-progress: false
+
+jobs:
+  manifest:
+    name: Manifest the sacred texts
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Open the architecture portal
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+
+      - name: Summon the wiki repository
+        env:
+          WIKI_TOKEN: ${{ secrets.WIKI_TOKEN || github.token }}
+          GIT_TERMINAL_PROMPT: '0'
+        shell: bash
+        run: |
+          set -euo pipefail
+          askpass="$(mktemp)"
+          trap 'rm -f "$askpass"' EXIT
+          cat > "$askpass" <<'EOF'
+          #!/bin/sh
+          case "$1" in
+            *Username*) printf '%s\n' x-access-token ;;
+            *) printf '%s\n' "$WIKI_TOKEN" ;;
+          esac
+          EOF
+          chmod 700 "$askpass"
+          export GIT_ASKPASS="$askpass"
+
+          wiki="$(mktemp -d)"
+          if ! git clone "https://github.com/${GITHUB_REPOSITORY}.wiki.git" "$wiki"; then
+            echo "::error::Enable the repository wiki and create its initial Home page. If authentication fails, configure the WIKI_TOKEN secret."
+            exit 1
+          fi
+
+          python3 - "$wiki" <<'PY'
+          from pathlib import Path
+          import shutil
+          import sys
+
+          source = Path("grimoir")
+          target = Path(sys.argv[1])
+          pages = {}
+          for page in sorted(source.rglob("*.md")):
+              if not page.is_file() or page.is_symlink():
+                  continue
+              key = page.stem.replace(" ", "-").casefold()
+              if key in pages:
+                  raise SystemExit(f"Duplicate wiki page name: {pages[key]} and {page}")
+              pages[key] = page
+          if not pages:
+              raise SystemExit("No Markdown pages found in grimoir/")
+          for page in pages.values():
+              destination = target / page.name.replace(" ", "-")
+              shutil.copyfile(page, destination)
+              print(f"Manifested: {destination.name}")
+          PY
+
+          git -C "$wiki" config user.name "grimoir-oracle[bot]"
+          git -C "$wiki" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$wiki" add --all
+          if git -C "$wiki" diff --cached --quiet; then
+            echo "The spirits have no new revelations."
+            exit 0
+          fi
+          git -C "$wiki" commit -m "Manifest the Grimoir from ${GITHUB_SHA:0:7}"
+          git -C "$wiki" push origin HEAD
