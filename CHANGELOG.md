@@ -10,6 +10,8 @@ The project intends to follow [Semantic Versioning](https://semver.org/).
 ### Added
 
 - MIT license and changelog.
+- Initial Architecture Grimoir home page under `grimoir/`.
+- Manifest Grimoir GitHub Actions workflow for publishing Markdown pages to the repository wiki on changes to `main` or manual invocation.
 
 ## [0.1.0] - 2026-12-10
 
