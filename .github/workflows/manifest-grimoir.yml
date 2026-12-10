@@ -73,9 +73,9 @@ jobs:
               shutil.copyfile(page, destination)
               print(f"Manifested: {destination.name}")
 
-          # Preserve the visual manifestations and their relative paths.
+          # Preserve illustrations, print files, and editable designs with their relative paths.
           visions = source / "visions"
-          allowed = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif"}
+          allowed = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif", ".pdf", ".stl", ".scad"}
           for asset in sorted(visions.rglob("*")):
               if not asset.is_file() or asset.is_symlink() or asset.suffix.lower() not in allowed:
                   continue

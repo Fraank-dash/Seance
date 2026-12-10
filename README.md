@@ -4,7 +4,7 @@
 
 **Spirit-driven Architecture Development Method (S-ADM)** — a satirical alternative to conventional enterprise architecture workshops, intended to summon Cursed Infrastructure through collective divination.
 
-Status: concept draft, v0.2.0.
+Status: concept draft, v0.3.0.
 
 ## Use cases
 
@@ -18,9 +18,13 @@ Status: concept draft, v0.2.0.
 
 ## Getting started
 
-For a tabletop session, use the [board illustration](grimoir/visions/enterprise-architecture-ouija-board.png) and a movable pointer as the planchette. Start with [Preparing the Circle](grimoir/Order-of-the-Rite.md#preparing-the-circle), then follow the [sacred rules](#the-sacred-rules).
+For a tabletop session, print the board in landscape at 100% (actual size). [A4 PDF](grimoir/visions/printable-ouija-board-a4.pdf) · [A3 PDF](grimoir/visions/printable-ouija-board-a3.pdf)
 
-The Architecture Grimoir collects the project's terminology in the [Ritual Lexicon](grimoir/Ritual-Lexicon.md). The [changelog](CHANGELOG.md) records the project's milestones and updates.
+Import the planchette model in millimetres and place its flat underside on the build plate. Use the tip to select a field. A movable pointer also works. [Planchette STL](grimoir/visions/planchette.stl)
+
+Start with [Preparing the Circle](grimoir/Order-of-the-Rite.md#preparing-the-circle), then follow the [sacred rules](#the-sacred-rules).
+
+The Architecture Grimoir collects the play materials in [The Ritual Kit](grimoir/Ritual-Kit.md) and the project's terminology in the [Ritual Lexicon](grimoir/Ritual-Lexicon.md). The [changelog](CHANGELOG.md) records the project's milestones and updates.
 
 ## Roles
 
@@ -153,7 +157,8 @@ Potential KPIs: Karma Score, Karmic Debt, Reincarnation Rate, Chakra Coverage, M
 
 ## Roadmap
 
-- [ ] Printable Enterprise Architecture Ouija Board and separate planchette
+- [x] Printable Enterprise Architecture Ouija Board
+- [x] Separate printable planchette
 - [ ] Digital oracle with randomized answers and session history
 - [ ] Architecture Grimoire and ADR export
 - [ ] Mermaid diagram export

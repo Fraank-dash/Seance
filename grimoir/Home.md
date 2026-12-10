@@ -10,6 +10,7 @@ This wiki documents the rituals, rules, terminology and cursed architecture patt
 
 - [The Séance Circle](Seance-Circle)
 - [The Order of the Rite](Order-of-the-Rite)
+- [The Ritual Kit](Ritual-Kit)
 - [Ritual Lexicon](Ritual-Lexicon)
 - [Project repository](https://github.com/Fraank-dash/Seance)
 - [Project concept](https://github.com/Fraank-dash/Seance/blob/main/README.md)

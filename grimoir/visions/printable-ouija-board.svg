@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210" role="img" aria-labelledby="board-title board-description">
+  <title id="board-title">Séance — Enterprise Architecture Ouija Board</title>
+  <desc id="board-description">A4 landscape game board with an architecture domain ring, technology and pattern fields, and ten response fields.</desc>
+  <defs>
+    <style>
+      .outer-frame { fill: none; stroke: #34231f; stroke-width: 0.64; }
+      .inner-frame { fill: none; stroke: #927250; stroke-width: 0.31; }
+      .ornament { fill: none; stroke: #793b30; stroke-width: 0.42; stroke-linecap: round; stroke-linejoin: round; }
+      .rule { fill: none; stroke: #927250; stroke-width: 0.30; }
+      .heading { fill: #30231f; font-family: "Noto Serif Display", Georgia, serif; font-weight: 700; text-anchor: middle; }
+      .section-label { fill: #6f332c; font-family: "Liberation Sans", sans-serif; font-size: 3.25px; font-weight: 700; letter-spacing: 0.50px; text-anchor: middle; }
+      .tile { fill: #fffdfa; stroke: #795b47; stroke-width: 0.40; }
+      .domain-tile { fill: #faf3e9; stroke: #793b30; stroke-width: 0.43; }
+      .answer-tile { fill: #fbf7f0; stroke: #795b47; stroke-width: 0.44; }
+      .close-tile { fill: #642b28; stroke: #642b28; stroke-width: 0.44; }
+      .label { fill: #30231f; font-family: "Liberation Sans", sans-serif; font-weight: 700; text-anchor: middle; }
+      .close-label { fill: #fff; }
+    </style>
+  </defs>
+
+  <rect width="297" height="210" fill="#fff"/>
+  <path class="outer-frame" d="M 13 8 H 284 L 289 13 V 197 L 284 202 H 13 L 8 197 V 13 Z"/>
+  <path class="inner-frame" d="M 14.5 10.5 H 282.5 L 286.5 14.5 V 195.5 L 282.5 199.5 H 14.5 L 10.5 195.5 V 14.5 Z"/>
+
+  <g id="masthead">
+    <g class="ornament" aria-hidden="true">
+      <path d="M 14 29 V 15 H 28 M 14 20 Q 16 16 20 14.5 M 14 25 Q 14 17 24 15"/>
+      <path d="M 283 29 V 15 H 269 M 283 20 Q 281 16 277 14.5 M 283 25 Q 283 17 273 15"/>
+      <path d="M 14 181 V 195 H 28 M 14 190 Q 16 194 20 195.5"/>
+      <path d="M 283 181 V 195 H 269 M 283 190 Q 281 194 277 195.5"/>
+      <g transform="translate(43.5 26.5)">
+        <circle r="5.6"/>
+        <circle r="2.1"/>
+        <path d="M 0 -7.2 V -10 M 0 7.2 V 10 M -7.2 0 H -10 M 7.2 0 H 10
+                 M -5.2 -5.2 L -7.1 -7.1 M 5.2 -5.2 L 7.1 -7.1
+                 M -5.2 5.2 L -7.1 7.1 M 5.2 5.2 L 7.1 7.1"/>
+      </g>
+      <g transform="translate(253.5 26.5)">
+        <path d="M 3.3 -7.1 A 7.9 7.9 0 1 0 3.3 7.1 A 8.2 8.2 0 0 1 3.3 -7.1 Z"/>
+        <path d="M 6.7 -3.2 V 1.8 M 4.2 -0.7 H 9.2 M 7.1 3.4 V 6.2 M 5.7 4.8 H 8.5"/>
+      </g>
+    </g>
+    <path class="rule" d="M 60 26.5 H 101 M 196 26.5 H 237"/>
+    <text class="heading" x="148.5" y="29" font-size="12" letter-spacing="1.15">SÉANCE</text>
+    <text class="section-label" x="148.5" y="37">ENTERPRISE ARCHITECTURE OUIJA BOARD</text>
+    <path class="rule" d="M 17 42 H 280"/>
+  </g>
+
+  <text class="section-label" x="43.5" y="49.5">SYSTEMS &amp; PATTERNS</text>
+  <text class="section-label" x="148.5" y="49.5">ARCHITECTURE DOMAINS</text>
+  <text class="section-label" x="253.5" y="49.5">PLATFORMS &amp; TOOLS</text>
+
+  <g id="systems-and-patterns">
+    <g id="technology-erp">
+      <rect class="tile" x="17.5" y="55.45" width="52" height="10.1" rx="1.55"/>
+      <text class="label" x="43.5" y="61.91" font-size="4.15">ERP</text>
+    </g>
+    <g id="technology-crm">
+      <rect class="tile" x="17.5" y="67.8" width="52" height="10.1" rx="1.55"/>
+      <text class="label" x="43.5" y="74.26" font-size="4.15">CRM</text>
+    </g>
+    <g id="technology-api-gateway">
+      <rect class="tile" x="17.5" y="80.15" width="52" height="10.1" rx="1.55"/>
+      <text class="label" x="43.5" y="86.61" font-size="4.15">API Gateway</text>
+    </g>
+    <g id="technology-microservices">
+      <rect class="tile" x="17.5" y="92.5" width="52" height="10.1" rx="1.55"/>
+      <text class="label" x="43.5" y="98.96" font-size="4.15">Microservices</text>
+    </g>
+    <g id="technology-monolith">
+      <rect class="tile" x="17.5" y="104.85" width="52" height="10.1" rx="1.55"/>
+      <text class="label" x="43.5" y="111.31" font-size="4.15">Monolith</text>
+    </g>
+    <g id="technology-service-bus">
+      <rect class="tile" x="17.5" y="117.2" width="52" height="10.1" rx="1.55"/>
+      <text class="label" x="43.5" y="123.66" font-size="4.15">Service Bus</text>
+    </g>
+    <g id="technology-mainframe">
+      <rect class="tile" x="17.5" y="129.55" width="52" height="10.1" rx="1.55"/>
+      <text class="label" x="43.5" y="136.01" font-size="4.15">Mainframe</text>
+    </g>
+  </g>
+
+  <g id="platforms-and-tools">
+    <g id="technology-kubernetes">
+      <rect class="tile" x="227.5" y="55.45" width="52" height="10.1" rx="1.55"/>
+      <text class="label" x="253.5" y="61.91" font-size="4.15">Kubernetes</text>
+    </g>
+    <g id="technology-data-lake">
+      <rect class="tile" x="227.5" y="67.8" width="52" height="10.1" rx="1.55"/>
+      <text class="label" x="253.5" y="74.26" font-size="4.15">Data Lake</text>
+    </g>
+    <g id="technology-iam">
+      <rect class="tile" x="227.5" y="80.15" width="52" height="10.1" rx="1.55"/>
+      <text class="label" x="253.5" y="86.61" font-size="4.15">IAM</text>
+    </g>
+    <g id="technology-ci-cd">
+      <rect class="tile" x="227.5" y="92.5" width="52" height="10.1" rx="1.55"/>
+      <text class="label" x="253.5" y="98.96" font-size="4.15">CI/CD</text>
+    </g>
+    <g id="technology-terraform">
+      <rect class="tile" x="227.5" y="104.85" width="52" height="10.1" rx="1.55"/>
+      <text class="label" x="253.5" y="111.31" font-size="4.15">Terraform</text>
+    </g>
+    <g id="technology-kafka">
+      <rect class="tile" x="227.5" y="117.2" width="52" height="10.1" rx="1.55"/>
+      <text class="label" x="253.5" y="123.66" font-size="4.15">Kafka</text>
+    </g>
+    <g id="technology-excel">
+      <rect class="tile" x="227.5" y="129.55" width="52" height="10.1" rx="1.55"/>
+      <text class="label" x="253.5" y="136.01" font-size="4.15">Excel</text>
+    </g>
+  </g>
+
+  <g id="architecture-domains">
+    <g aria-hidden="true">
+      <ellipse cx="148.5" cy="98" rx="57.5" ry="39" fill="none" stroke="#ad8f71" stroke-width="0.36"/>
+      <ellipse cx="148.5" cy="98" rx="52.5" ry="35" fill="none" stroke="#b99b80" stroke-width="0.30" stroke-dasharray="0.7 1.6"/>
+      <path class="rule" d="M 148.5 98 L 148.5 59.5"/>
+      <path class="rule" d="M 148.5 98 L 190.5 70.5"/>
+      <path class="rule" d="M 148.5 98 L 205.5 90.5"/>
+      <path class="rule" d="M 148.5 98 L 199.5 114.5"/>
+      <path class="rule" d="M 148.5 98 L 176.5 135"/>
+      <path class="rule" d="M 148.5 98 L 120.5 135"/>
+      <path class="rule" d="M 148.5 98 L 97.5 114.5"/>
+      <path class="rule" d="M 148.5 98 L 91.5 90.5"/>
+      <path class="rule" d="M 148.5 98 L 106.5 70.5"/>
+      <circle cx="148.5" cy="98" r="23.5" fill="#fffdfa" stroke="#793b30" stroke-width="0.46"/>
+      <circle cx="148.5" cy="98" r="20.7" fill="none" stroke="#927250" stroke-width="0.30" stroke-dasharray="0.7 1.2"/>
+      <g class="ornament" transform="translate(148.5 98)">
+        <path d="M 0 -16 L 14 0 L 0 16 L -14 0 Z" stroke-width="0.30"/>
+        <path d="M 0 -10 L 8.7 -5 V 5 L 0 10 L -8.7 5 V -5 Z
+                 M -8.7 -5 L 0 0 L 8.7 -5 M 0 0 V 10" stroke-width="0.65"/>
+        <path d="M 0 -23.5 V -18.4 M 0 18.4 V 23.5 M -23.5 0 H -18.4 M 18.4 0 H 23.5"/>
+        <path d="M 0 -18.4 L 1.2 -17.2 L 0 -16 L -1.2 -17.2 Z
+                 M 0 16 L 1.2 17.2 L 0 18.4 L -1.2 17.2 Z
+                 M -16.4 -1.2 L -15.2 0 L -16.4 1.2 L -17.6 0 Z
+                 M 16.4 -1.2 L 17.6 0 L 16.4 1.2 L 15.2 0 Z"/>
+      </g>
+    </g>
+    <g id="domain-business">
+      <rect class="domain-tile" x="132.75" y="54.65" width="31.5" height="9.7" rx="1.55"/>
+      <text class="label" x="148.5" y="60.74" font-size="3.65">Business</text>
+    </g>
+    <g id="domain-application">
+      <rect class="domain-tile" x="174.75" y="65.65" width="31.5" height="9.7" rx="1.55"/>
+      <text class="label" x="190.5" y="71.74" font-size="3.65">Application</text>
+    </g>
+    <g id="domain-compliance">
+      <rect class="domain-tile" x="189.75" y="85.65" width="31.5" height="9.7" rx="1.55"/>
+      <text class="label" x="205.5" y="91.74" font-size="3.65">Compliance</text>
+    </g>
+    <g id="domain-legacy">
+      <rect class="domain-tile" x="183.75" y="109.65" width="31.5" height="9.7" rx="1.55"/>
+      <text class="label" x="199.5" y="115.74" font-size="3.65">Legacy</text>
+    </g>
+    <g id="domain-data">
+      <rect class="domain-tile" x="160.75" y="130.15" width="31.5" height="9.7" rx="1.55"/>
+      <text class="label" x="176.5" y="136.24" font-size="3.65">Data</text>
+    </g>
+    <g id="domain-technology">
+      <rect class="domain-tile" x="104.75" y="130.15" width="31.5" height="9.7" rx="1.55"/>
+      <text class="label" x="120.5" y="136.24" font-size="3.65">Technology</text>
+    </g>
+    <g id="domain-on-prem">
+      <rect class="domain-tile" x="81.75" y="109.65" width="31.5" height="9.7" rx="1.55"/>
+      <text class="label" x="97.5" y="115.74" font-size="3.65">On-Prem</text>
+    </g>
+    <g id="domain-cloud">
+      <rect class="domain-tile" x="75.75" y="85.65" width="31.5" height="9.7" rx="1.55"/>
+      <text class="label" x="91.5" y="91.74" font-size="3.65">Cloud</text>
+    </g>
+    <g id="domain-security">
+      <rect class="domain-tile" x="90.75" y="65.65" width="31.5" height="9.7" rx="1.55"/>
+      <text class="label" x="106.5" y="71.74" font-size="3.65">Security</text>
+    </g>
+  </g>
+
+  <g id="shadow-it">
+    <g id="technology-shadow-it">
+      <rect class="tile" x="127" y="142.9" width="43" height="9.4" rx="1.55"/>
+      <text class="label" x="148.5" y="148.88" font-size="3.75">Shadow IT</text>
+    </g>
+  </g>
+
+  <g id="board-responses">
+    <path class="rule" d="M 17 157.4 H 116 M 181 157.4 H 280"/>
+    <text class="section-label" x="148.5" y="158.5">BOARD RESPONSES</text>
+    <g id="response-yes">
+      <rect class="answer-tile" x="17" y="164.65" width="49" height="12.5" rx="1.55"/>
+      <text class="label" x="41.5" y="172.62" font-size="5.05">YES</text>
+    </g>
+    <g id="response-no">
+      <rect class="answer-tile" x="70.5" y="164.65" width="49" height="12.5" rx="1.55"/>
+      <text class="label" x="95" y="172.62" font-size="5.05">NO</text>
+    </g>
+    <g id="response-maybe">
+      <rect class="answer-tile" x="124" y="164.65" width="49" height="12.5" rx="1.55"/>
+      <text class="label" x="148.5" y="172.16" font-size="3.7">MAYBE</text>
+    </g>
+    <g id="response-it-depends">
+      <rect class="answer-tile" x="177.5" y="164.65" width="49" height="12.5" rx="1.55"/>
+      <text class="label" x="202" y="172.16" font-size="3.7">IT DEPENDS</text>
+    </g>
+    <g id="response-out-of-scope">
+      <rect class="answer-tile" x="231" y="164.65" width="49" height="12.5" rx="1.55"/>
+      <text class="label" x="255.5" y="172.16" font-size="3.7">OUT OF SCOPE</text>
+    </g>
+    <g id="response-legacy">
+      <rect class="answer-tile" x="17" y="179.95" width="49" height="12.5" rx="1.55"/>
+      <text class="label" x="41.5" y="187.46" font-size="3.7">LEGACY</text>
+    </g>
+    <g id="response-deprecated">
+      <rect class="answer-tile" x="70.5" y="179.95" width="49" height="12.5" rx="1.55"/>
+      <text class="label" x="95" y="187.46" font-size="3.7">DEPRECATED</text>
+    </g>
+    <g id="response-needs-alignment">
+      <rect class="answer-tile" x="124" y="179.95" width="49" height="12.5" rx="1.55"/>
+      <text class="label" x="148.5" y="187.46" font-size="3.7">NEEDS ALIGNMENT</text>
+    </g>
+    <g id="response-ask-the-vendor">
+      <rect class="answer-tile" x="177.5" y="179.95" width="49" height="12.5" rx="1.55"/>
+      <text class="label" x="202" y="187.46" font-size="3.7">ASK THE VENDOR</text>
+    </g>
+    <g id="response-end-of-support">
+      <rect class="close-tile" x="231" y="179.95" width="49" height="12.5" rx="1.55"/>
+      <text class="label close-label" x="255.5" y="187.46" font-size="3.7">END OF SUPPORT</text>
+    </g>
+  </g>
+
+  <g class="ornament" aria-hidden="true">
+    <path d="M 128 196 H 144 M 153 196 H 169"/>
+    <path d="M 148.5 194.5 L 150 196 L 148.5 197.5 L 147 196 Z"/>
+  </g>
+</svg>

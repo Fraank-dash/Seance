@@ -7,6 +7,23 @@ The project intends to follow [Semantic Versioning](https://semver.org/).
 
 [Changes on main](https://github.com/Fraank-dash/Seance/commits/main/)
 
+## v0.3.0 - 11-12-2026
+
+### Added
+
+- Add an A4 landscape print board as a PDF and editable SVG with all 34 play fields.
+- Add an A3 landscape PDF of the board with the same play fields and layout.
+- Add a 3D-printable planchette with a pointer tip, viewing opening and editable OpenSCAD source.
+
+### Docs
+
+- Update the README for v0.3.0, link both board sizes and the planchette, and document the print settings.
+- Collect the board, planchette and session records on the Ritual Kit page and link it from the Grimoir home page and README.
+
+### CI
+
+- Publish print PDFs, STL models and OpenSCAD sources alongside the other Grimoir assets in the wiki.
+
 ## v0.2.0 - 10-12-2026
 
 ### Added
