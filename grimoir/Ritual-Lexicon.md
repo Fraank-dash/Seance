@@ -121,7 +121,7 @@ Each role has a play prompt in [The Séance Circle](Seance-Circle).
 | Karmic Debt | Technical Debt | The future cost of architecture compromises, also named as a potential KPI. |
 | Spiritual Audit | Architecture Review | The closing recap that checks the Summoned Architecture against current requirements and the Sacred Commandments and identifies work for follow-up. [The Order of the Rite](Order-of-the-Rite#the-spiritual-audit) |
 | Technical Exorcism | Decommissioning | The ritual removal of retired systems or components. |
-| Infrastructure as Curse | Infrastructure as Code | The satirical name for describing cursed infrastructure in code. The roadmap proposes fictional Terraform examples. |
+| Infrastructure as Curse | Infrastructure as Code | The satirical name for describing cursed infrastructure in code. Fictional HCL models represent the Haunted Architecture at the start and the Summoned Architecture at the end of a sitting. [Infrastructure as Curse](Infrastructure-as-Curse) |
 | Proof of Contact | Proof of Concept | A small exercise to test whether a summoned idea is feasible. |
 | Summoning Plan | Reference Architecture | The reusable architecture blueprint on the board illustration's margin. |
 

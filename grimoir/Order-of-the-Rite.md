@@ -8,7 +8,7 @@ In Séance, the **Preliminary** phase is a setup step before the first turn. The
 
 | Setting | What the circle agrees on |
 |---|---|
-| Scope | Choose the architecture topic and the part of the enterprise it concerns. |
+| Scope | Choose the architecture topic and the part of the enterprise it concerns. Select a starting Haunted Architecture from [Infrastructure as Curse](Infrastructure-as-Curse) or inherit the previous sitting's model. Preserve the baseline and prepare a separate working copy. |
 | Answer method | Set out the board and planchette, or agree on a random selection method for a digital session. |
 | Roles | Choose the Enterprise Medium, assign the other roles needed for the session and record the limited set of options each role brings. [The Séance Circle](Seance-Circle) |
 | Time | Decide how long the session will run. |
@@ -48,6 +48,8 @@ At the end of each sitting, the circle reviews the Summoned Architecture before 
 | Circle | Agree which decisions to carry forward and add unresolved questions to the Architecture Backlog. |
 
 In the payroll example, the ledger keeper checks whether the model gives exactly one system responsibility for the 06:00 export. The Karmic Auditor can flag a manual handover as Karmic Debt. If the circle still needs to work out who owns the handover, it records that question in the backlog.
+
+Compare the Haunted and Summoned HCL models before closing. Retain the diff, link changed fields to the ADRs and keep unresolved requirements and Karmic Debt in the session records. [Infrastructure as Curse](Infrastructure-as-Curse)
 
 The Enterprise Medium then closes the portal at END OF SUPPORT. If the remaining work calls for another cycle, prepare a new sitting using the latest Summoned Architecture, the Requirements Ledger and the Architecture Backlog to set its scope.
 

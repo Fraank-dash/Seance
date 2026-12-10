@@ -17,6 +17,10 @@ The model measures 81 × 62 × 5 mm and has a 10 mm viewing opening. Import the 
 - [3D-printable model (STL)](visions/planchette.stl)
 - [Editable design (OpenSCAD)](visions/planchette.scad)
 
+## Cursed Infrastructure
+
+Choose a starting curse from [Infrastructure as Curse](Infrastructure-as-Curse), preserve the original HCL model, and prepare a separate copy for the sitting's manifestations. No Terraform deployment is required.
+
 ## Session Records
 
 Set out paper or open a shared document for the sitting's records.

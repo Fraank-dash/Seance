@@ -7,6 +7,16 @@ The project intends to follow [Semantic Versioning](https://semver.org/).
 
 [Changes on main](https://github.com/Fraank-dash/Seance/commits/main/)
 
+## Unreleased
+
+### Added
+
+- Three playable Infrastructure as Curse scenarios: The Eternal Spreadsheet, The Kubernetes Shrine and The Undead Mainframe, with fictional HCL baselines, example targets, requirements, invocation cards, ADRs and audit notes.
+
+### Docs
+
+- Make the Haunted-to-Summoned Architecture transformation the central game artifact and link the curses from the README and Grimoir. Mark fictional Terraform examples complete in the roadmap.
+
 ## v0.3.0 - 11-12-2026
 
 ### Added

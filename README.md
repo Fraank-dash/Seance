@@ -22,6 +22,8 @@ For a tabletop session, print the board in landscape at 100% (actual size). [A4 
 
 Import the planchette model in millimetres and place its flat underside on the build plate. Use the tip to select a field. A movable pointer also works. [Planchette STL](grimoir/visions/planchette.stl)
 
+Choose a fictional starting architecture from [Infrastructure as Curse](grimoir/Infrastructure-as-Curse.md). Preserve its Haunted Architecture and finish the sitting with a Summoned Architecture, a diff and traceable ADRs.
+
 Start with [Preparing the Circle](grimoir/Order-of-the-Rite.md#preparing-the-circle), then follow the [sacred rules](#the-sacred-rules).
 
 The Architecture Grimoir collects the play materials in [The Ritual Kit](grimoir/Ritual-Kit.md) and the project's terminology in the [Ritual Lexicon](grimoir/Ritual-Lexicon.md). The [changelog](CHANGELOG.md) records the project's milestones and updates.
@@ -48,7 +50,7 @@ Find a profile and a sample line for each role in [The Séance Circle](grimoir/S
 3. **Spirit-driven Decision Making.** The Enterprise Medium checks that proposed architecture options come from the roles in play. Ask one question at a time. Let the planchette select technologies, patterns or answers. Nobody should deliberately steer it, including the vendor. A digital version may use random selection instead.
 4. **Architecture Decision Ritual.** Check the manifestation against the current requirements and record each decision in an Architecture Divination Record (ADR), including any intentional contradictions and their consequences. Default rationale: “The spirits demanded it.” If the board yields IT DEPENDS or NEEDS ALIGNMENT, ask a follow-up question and record unresolved decisions explicitly.
 5. **Spiritual Audit.** Review the Summoned Architecture against the Requirements Ledger and the Sacred Commandments. Record unresolved questions in the Architecture Backlog. [The Spiritual Audit](grimoir/Order-of-the-Rite.md#the-spiritual-audit)
-6. **Closing the Portal.** After the review, move the planchette to END OF SUPPORT. If the remaining work calls for another S-ADM cycle, use the Architecture Backlog to prepare a new sitting.
+6. **Closing the Portal.** Retain the original and summoned HCL models, their diff, the Requirements Ledger, ADRs and Architecture Backlog. After the review, move the planchette to END OF SUPPORT. If the remaining work calls for another S-ADM cycle, use the Architecture Backlog to prepare a new sitting.
 
 The physical board relies on the ideomotor effect and group participation, not evidence of supernatural communication. A facilitator can stop the game at any time.
 
@@ -162,7 +164,7 @@ Potential KPIs: Karma Score, Karmic Debt, Reincarnation Rate, Chakra Coverage, M
 - [ ] Digital oracle with randomized answers and session history
 - [ ] Architecture Grimoire and ADR export
 - [ ] Mermaid diagram export
-- [ ] Fictional Infrastructure as Curse / Terraform examples (no real deployment)
+- [x] Fictional Infrastructure as Curse / Terraform examples (no real deployment)
 - [ ] Spiritual Data Quality and Karmic Performance Indicators
 
 Working name for the orchestration engine: **NECRO — Non-deterministic Enterprise Conjuration and Ritual Orchestration**.
