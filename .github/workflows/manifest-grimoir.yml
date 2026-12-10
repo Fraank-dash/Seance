@@ -72,6 +72,17 @@ jobs:
               destination = target / page.name.replace(" ", "-")
               shutil.copyfile(page, destination)
               print(f"Manifested: {destination.name}")
+
+          # Preserve the visual manifestations and their relative paths.
+          visions = source / "visions"
+          allowed = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif"}
+          for asset in sorted(visions.rglob("*")):
+              if not asset.is_file() or asset.is_symlink() or asset.suffix.lower() not in allowed:
+                  continue
+              destination = target / asset.relative_to(source)
+              destination.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copyfile(asset, destination)
+              print(f"Manifested vision: {destination.relative_to(target)}")
           PY
 
           git -C "$wiki" config user.name "grimoir-oracle[bot]"

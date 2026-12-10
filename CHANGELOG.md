@@ -13,6 +13,8 @@ The project intends to follow [Semantic Versioning](https://semver.org/).
 - Initial Architecture Grimoir home page under `grimoir/`.
 - Manifest Grimoir GitHub Actions workflow for publishing Markdown pages to the repository wiki on changes to `main` or manual invocation.
 
+- Move the board artwork into `grimoir/visions/` and publish visual assets alongside the wiki pages.
+
 ## [0.1.0] - 2026-12-10
 
 Initial concept draft — *The First Summoning*. This entry documents the concept milestone, not a tagged software release.

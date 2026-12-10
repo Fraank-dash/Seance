@@ -12,7 +12,15 @@ This wiki documents the rituals, rules, terminology and cursed architecture patt
 - [Project concept](https://github.com/Fraank-dash/Seance/blob/main/README.md)
 - [Changelog](https://github.com/Fraank-dash/Seance/blob/main/CHANGELOG.md)
 
+## Visions
+
+![Enterprise Architecture Ouija Board](visions/enterprise-architecture-ouija-board.png)
+
+[How to use the Ouija Board (German infographic)](visions/how-to-use-ouija-board.png)
+
 ## Manifestation protocol
+
+The visual manifestations live in `grimoir/visions/` and are published alongside the pages.
 
 The Markdown sources live in the repository's `grimoir/` directory. The **Manifest Grimoir** workflow publishes them to this wiki after changes on `main`, or when invoked manually.
 
